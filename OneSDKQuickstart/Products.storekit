@@ -1,0 +1,253 @@
+{
+  "identifier": "9F3C2C4E-5C2A-4B7E-9C1D-0A1B2C3D4E5F",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "1200",
+      "familyShareable": false,
+      "internalID": "6F1A2B3C-0001-4000-8000-000000000001",
+      "localizations": [
+        {
+          "description": "Consumable ₩1,200",
+          "displayName": "Handful of Coins",
+          "locale": "en_US"
+        },
+        {
+          "description": "소모성 ₩1,200",
+          "displayName": "코인 한 줌",
+          "locale": "ko"
+        }
+      ],
+      "productID": "coin_pack_starter",
+      "referenceName": "Handful of Coins",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "3300",
+      "familyShareable": false,
+      "internalID": "6F1A2B3C-0002-4000-8000-000000000002",
+      "localizations": [
+        {
+          "description": "Consumable ₩3,300",
+          "displayName": "Pouch of Coins",
+          "locale": "en_US"
+        },
+        {
+          "description": "소모성 ₩3,300",
+          "displayName": "코인 주머니",
+          "locale": "ko"
+        }
+      ],
+      "productID": "coin_pack_small",
+      "referenceName": "Pouch of Coins",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "5500",
+      "familyShareable": false,
+      "internalID": "6F1A2B3C-0003-4000-8000-000000000003",
+      "localizations": [
+        {
+          "description": "Consumable ₩5,500",
+          "displayName": "Box of Coins",
+          "locale": "en_US"
+        },
+        {
+          "description": "소모성 ₩5,500",
+          "displayName": "코인 상자",
+          "locale": "ko"
+        }
+      ],
+      "productID": "coin_pack_medium",
+      "referenceName": "Box of Coins",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "11000",
+      "familyShareable": false,
+      "internalID": "6F1A2B3C-0004-4000-8000-000000000004",
+      "localizations": [
+        {
+          "description": "Consumable ₩11,000",
+          "displayName": "Vault of Coins",
+          "locale": "en_US"
+        },
+        {
+          "description": "소모성 ₩11,000",
+          "displayName": "코인 금고",
+          "locale": "ko"
+        }
+      ],
+      "productID": "coin_pack_large",
+      "referenceName": "Vault of Coins",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "22000",
+      "familyShareable": false,
+      "internalID": "6F1A2B3C-0005-4000-8000-000000000005",
+      "localizations": [
+        {
+          "description": "Consumable ₩22,000",
+          "displayName": "Cart of Coins",
+          "locale": "en_US"
+        },
+        {
+          "description": "소모성 ₩22,000",
+          "displayName": "코인 수레",
+          "locale": "ko"
+        }
+      ],
+      "productID": "coin_pack_mega",
+      "referenceName": "Cart of Coins",
+      "type": "Consumable"
+    }
+  ],
+  "settings": {
+    "_askToBuyEnabled": false,
+    "_billingIssuesEnabled": false,
+    "_disableDialogs": false,
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "KOR",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "6F1A2B3C-1000-4000-8000-000000000101",
+      "localizations": [],
+      "name": "All Pass",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "9900",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6F1A2B3C-0101-4000-8000-000000000101",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Auto-renewable subscription · ₩9,900 per month",
+              "displayName": "All Pass",
+              "locale": "en_US"
+            },
+            {
+              "description": "자동 갱신 구독 · 매월 ₩9,900",
+              "displayName": "올패스",
+              "locale": "ko"
+            }
+          ],
+          "productID": "sub_char_allpass",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "All Pass",
+          "subscriptionGroupID": "6F1A2B3C-1000-4000-8000-000000000101",
+          "type": "RecurringSubscription"
+        }
+      ]
+    },
+    {
+      "id": "6F1A2B3C-1000-4000-8000-000000000102",
+      "localizations": [],
+      "name": "Warden Pass",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "4900",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6F1A2B3C-0102-4000-8000-000000000102",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Auto-renewable subscription · ₩4,900 per month",
+              "displayName": "Warden Pass",
+              "locale": "en_US"
+            },
+            {
+              "description": "자동 갱신 구독 · 매월 ₩4,900",
+              "displayName": "Warden 이용권",
+              "locale": "ko"
+            }
+          ],
+          "productID": "sub_char_warden",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Warden Pass",
+          "subscriptionGroupID": "6F1A2B3C-1000-4000-8000-000000000102",
+          "type": "RecurringSubscription"
+        }
+      ]
+    },
+    {
+      "id": "6F1A2B3C-1000-4000-8000-000000000103",
+      "localizations": [],
+      "name": "Drifter Pass",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "4900",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6F1A2B3C-0103-4000-8000-000000000103",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Auto-renewable subscription · ₩4,900 per month",
+              "displayName": "Drifter Pass",
+              "locale": "en_US"
+            },
+            {
+              "description": "자동 갱신 구독 · 매월 ₩4,900",
+              "displayName": "Drifter 이용권",
+              "locale": "ko"
+            }
+          ],
+          "productID": "sub_char_drifter",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Drifter Pass",
+          "subscriptionGroupID": "6F1A2B3C-1000-4000-8000-000000000103",
+          "type": "RecurringSubscription"
+        }
+      ]
+    },
+    {
+      "id": "6F1A2B3C-1000-4000-8000-000000000104",
+      "localizations": [],
+      "name": "Hopper Pass",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "3900",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6F1A2B3C-0104-4000-8000-000000000104",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Auto-renewable subscription · ₩3,900 per month",
+              "displayName": "Hopper Pass",
+              "locale": "en_US"
+            },
+            {
+              "description": "자동 갱신 구독 · 매월 ₩3,900",
+              "displayName": "Hopper 이용권",
+              "locale": "ko"
+            }
+          ],
+          "productID": "sub_char_hopper",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Hopper Pass",
+          "subscriptionGroupID": "6F1A2B3C-1000-4000-8000-000000000104",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

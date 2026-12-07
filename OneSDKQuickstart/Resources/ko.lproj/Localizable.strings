@@ -1,0 +1,124 @@
+/* ONEsdk Quickstart — Korean. Keys are the English text in the code. */
+
+/* Tabs and titles */
+"Home" = "홈";
+"Purchase" = "결제";
+"Purchases" = "구매 내역";
+"Store extensions" = "스토어 확장";
+"ONEsdk Quickstart" = "ONEsdk Quickstart";
+"App Store" = "App Store";
+"Close" = "닫기";
+
+/* Home */
+"Connecting to App Store" = "App Store에 연결하는 중";
+"Connected to App Store" = "App Store에 연결됨";
+"Ready to take payments" = "결제를 받을 수 있습니다";
+"Cannot connect to App Store" = "App Store에 연결할 수 없음";
+"Try again in a moment" = "잠시 뒤 다시 시도하세요";
+"Reconnect" = "다시 연결";
+"Features" = "기능";
+"Features — available once connected" = "기능 — 연결되면 쓸 수 있습니다";
+"Products · buy · purchase options" = "조회 · 구매 · 구매 옵션";
+"Owned purchases · consume · acknowledge · restore" = "보유한 구매 · consume · acknowledge · 복원";
+"App Store · refund request · offer code · storefront · Family Sharing" = "App Store · 환불 요청 · 오퍼 코드 · 스토어프론트 · 가족 공유";
+"Connect to the store first" = "먼저 스토어에 연결하세요";
+"The Home screen shows the connection." = "연결 상태는 홈에서 볼 수 있습니다.";
+
+/* Purchase */
+"Coin packs" = "코인 팩";
+"Character subscriptions" = "캐릭터 구독";
+"Consumable" = "소비형";
+"Subscription" = "구독";
+"Subscribed" = "구독 중";
+"Not in store" = "스토어에 없음";
+"Could not load the products · %@" = "상품을 불러오지 못했습니다 · %@";
+"The store returned no products. Check that the products in Products.swift are registered for this app." = "스토어가 상품을 돌려주지 않았습니다. Products.swift의 상품이 이 앱에 등록되어 있는지 확인하세요.";
+"Manage subscriptions" = "구독 관리";
+"Purchases are turned off on this device (Screen Time or device management). You can still see and restore what you own." = "이 기기에서는 구매가 꺼져 있습니다(스크린 타임 또는 기기 관리). 보유한 구매를 보고 복원할 수는 있습니다.";
+"Started on App Store" = "App Store에서 시작한 구매";
+"The user tapped this product on the app's App Store page. The app buys it with the usual purchase call, now or later. Swipe to drop it. PromotedPurchases.swift" = "사용자가 App Store의 앱 페이지에서 이 상품을 눌렀습니다. 앱은 평소의 purchase 호출로 지금 또는 나중에 구매합니다. 밀어서 목록에서 뺄 수 있습니다. PromotedPurchases.swift";
+"Names, descriptions and prices are the ones the store returned (ProductDetails.title, productDescription, formattedPrice), in the store's currency. Consume and acknowledge are on the Purchases screen. The place for server verification is marked in PurchaseFlow.swift." = "상품 이름 · 설명 · 가격은 스토어가 돌려준 값(ProductDetails.title, productDescription, formattedPrice)을 스토어 통화 그대로 보여 줍니다. consume과 acknowledge는 구매 내역에서 합니다. 서버 검증 자리는 PurchaseFlow.swift에 표시되어 있습니다.";
+"Purchase complete: %@" = "구매 완료: %@";
+"%@: waiting for approval. When it is approved, finish it on the Purchases screen." = "%@: 승인을 기다리는 중입니다. 승인되면 구매 내역에서 마무리하세요.";
+"The payment failed. Check the payment method. · %@" = "결제에 실패했습니다. 결제 수단을 확인하세요 · %@";
+"The store is not available now. Try again in a moment. · %@" = "지금은 스토어를 쓸 수 없습니다. 잠시 뒤 다시 시도하세요 · %@";
+"You already own it. Finish it on the Purchases screen. · %@" = "이미 가진 상품입니다. 구매 내역에서 마무리하세요 · %@";
+"Purchases are not allowed on this device. · %@" = "이 기기에서는 구매할 수 없습니다 · %@";
+"The purchase failed. · %@" = "구매에 실패했습니다 · %@";
+
+/* Purchase options sheet */
+"Purchase options" = "구매 옵션";
+"Billing period" = "결제 주기";
+"Quantity" = "수량";
+"App Store sells up to 10 of a consumable at a time. Grant the item by PurchaseData.quantity." = "App Store는 소비형 상품을 한 번에 10개까지 팝니다. 아이템은 PurchaseData.quantity만큼 지급하세요.";
+"More options" = "옵션 더 보기";
+"appAccountToken · Ask to Buy" = "appAccountToken · 구입 요청";
+"Send appAccountToken" = "appAccountToken 보내기";
+"Simulate Ask to Buy" = "구입 요청(Ask to Buy) 흉내";
+"Sandbox only: the purchase waits for approval" = "샌드박스 전용: 구매가 승인을 기다립니다";
+"appAccountToken ties the purchase to your user and comes back on the purchase. Use one stable UUID per user account." = "appAccountToken은 구매를 앱의 사용자와 묶는 값으로, 구매에 그대로 실려 돌아옵니다. 사용자 계정마다 바뀌지 않는 UUID 하나를 쓰세요.";
+"Subscribed · Manage subscription" = "구독 중 · 구독 관리";
+"Buy" = "구매";
+"Buy · %@" = "구매 · %@";
+"Subscribe" = "구독";
+
+/* Purchases */
+"The purchases the store returns for this Apple Account (queryPurchases): purchases not yet consumed or acknowledged, and active subscriptions. Finish the ones with work left." = "스토어가 이 Apple 계정에 돌려주는 구매(queryPurchases)입니다. 아직 consume · acknowledge 하지 않은 구매와 사용 중인 구독이 보입니다. 할 일이 남은 구매를 마무리하세요.";
+"Could not read the purchases · %@" = "구매를 읽지 못했습니다 · %@";
+"No purchases" = "구매가 없습니다";
+"Purchases: %lld" = "구매 %lld건";
+"Purchases: %lld · %lld to finish" = "구매 %lld건 · 마무리할 것 %lld건";
+"Restore purchases" = "구매 복원";
+"App Store may ask the user to sign in, so restore only when the user taps a button. Then read the purchases again with queryPurchases." = "App Store가 로그인을 요청할 수 있으므로 사용자가 버튼을 눌렀을 때만 복원하세요. 복원한 뒤 queryPurchases로 구매를 다시 읽습니다.";
+"Waiting for approval" = "승인 대기";
+"When it is approved, it comes back through the purchases updated listener." = "승인되면 구매 갱신 리스너로 다시 옵니다.";
+"Refunded" = "환불됨";
+"Take the item back. The SDK finishes this purchase once the app has seen it." = "지급한 아이템을 회수하세요. 앱에 한 번 넘긴 뒤 SDK가 이 구매를 마무리합니다.";
+"Not finished" = "마무리 안 됨";
+"It comes back at every launch until you consume or acknowledge it." = "consume 또는 acknowledge 하기 전까지 실행할 때마다 다시 옵니다.";
+"Renews %@" = "%@에 갱신";
+"Ends %@ · auto-renew off" = "%@에 종료 · 자동 갱신 꺼짐";
+"%@ done: %@" = "%1$@ 완료: %2$@";
+"%@ failed: %@" = "%1$@ 실패: %2$@";
+
+/* Store extensions */
+"It returns nil in a build for another store. On Android, OneStoreExtensions gives ONE store's own features (license check, sign-in, update) with the same call." = "다른 스토어 빌드에서는 nil을 돌려줍니다. Android에서는 같은 호출에 OneStoreExtensions를 넘겨 원스토어 전용 기능(라이선스 확인 · 로그인 · 업데이트)을 씁니다.";
+"Per purchase" = "구매별";
+"No purchases. Buy on the Purchase screen first." = "구매가 없습니다. 먼저 결제 화면에서 구매하세요.";
+"appAccountToken" = "appAccountToken";
+"Expiration" = "만료 시각";
+"Request refund" = "환불 요청";
+"appAccountToken(of:) and expirationDate(of:) read the purchase; beginRefundRequest(for:in:) opens App Store's refund sheet." = "appAccountToken(of:)과 expirationDate(of:)는 구매에서 값을 읽고, beginRefundRequest(for:in:)는 App Store 환불 요청 화면을 엽니다.";
+"Refund requested. If App Store grants it, the purchase comes back as refunded." = "환불을 요청했습니다. App Store가 승인하면 구매가 환불됨으로 다시 옵니다.";
+"Refund request failed: %@" = "환불 요청 실패: %@";
+
+/* Log */
+"Log" = "로그";
+"All" = "전체";
+"Calls" = "호출";
+"Success" = "성공";
+"Failure" = "실패";
+"Pending" = "보류";
+"· %lld lines" = "· %lld줄";
+"Share log" = "로그 공유";
+"Clear log" = "로그 지우기";
+"Log cleared" = "로그를 지웠습니다";
+"To the bottom" = "맨 아래로";
+"No records yet" = "아직 기록이 없습니다";
+"Look up products, buy, or finish a purchase, and the calls and their results pile up here to the millisecond." = "상품을 조회하거나 구매하거나 구매를 마무리하면, 호출과 결과가 밀리초 단위로 여기에 쌓입니다.";
+"No lines match this filter" = "이 조건에 맞는 줄이 없습니다";
+"Pick another filter from the chips above" = "위의 칩에서 다른 조건을 고르세요";
+
+/* Store extensions — more App Store features */
+"This device" = "이 기기";
+"Can make payments" = "결제 가능";
+"Storefront" = "스토어프론트";
+"Promoted purchases" = "홍보 구매";
+"canMakePayments is false when Screen Time or device management turns purchases off: hide the buy buttons then. storefront() gives the country of the user's App Store account as a three-letter code. isPromotedPurchaseSupported is true on iOS 16.4 and later; a purchase started on the app's App Store page shows up on the Purchase screen." = "canMakePayments는 스크린 타임이나 기기 관리로 구매가 꺼져 있으면 false입니다. 이때 구매 버튼을 숨기세요. storefront()는 사용자 App Store 계정의 국가를 세 글자 코드로 돌려줍니다. isPromotedPurchaseSupported는 iOS 16.4 이상에서 true이고, App Store의 앱 페이지에서 시작한 구매는 결제 화면에 나타납니다.";
+"Redeem offer code" = "오퍼 코드 입력";
+"Offer codes need iOS 16 or later." = "오퍼 코드는 iOS 16 이상에서 쓸 수 있습니다.";
+"Could not open the offer code sheet: %@" = "오퍼 코드 입력 화면을 열지 못했습니다: %@";
+"Per product" = "상품별";
+"No products. Open the Purchase screen first." = "상품이 없습니다. 먼저 결제 화면을 여세요.";
+"Family Sharing" = "가족 공유";
+"isFamilyShareable(_:) tells whether the user's family can share the product. It answers for products the store returned in this run." = "isFamilyShareable(_:)은 사용자의 가족이 이 상품을 공유할 수 있는지 알려 줍니다. 이번 실행에서 스토어가 돌려준 상품에 대해 답합니다.";
